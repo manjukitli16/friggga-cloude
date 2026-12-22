@@ -1,5 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
+const path = require('path');
 const helloRouter = require('./routes/hello');
 const usersRouter = require('./routes/users');
 
@@ -9,17 +10,24 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 app.use('/api/hello', helloRouter);
 app.use('/api/users', usersRouter);
+app.use(express.static(path.join(__dirname, 'public')));
 
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/backend_db')
-  .then(() => {
+async function startServer() {
+  try {
+    await mongoose.connect(
+      process.env.MONGODB_URI || 'mongodb://localhost:27017/backend_db'
+    );
     console.log('Connected to MongoDB');
+
     app.listen(PORT, () => {
-      console.log(`Server running on port ${PORT}`);
+      console.log(`Frontend and API server running on port ${PORT}`);
     });
-  })
-  .catch((err) => {
+  } catch (err) {
     console.error('MongoDB connection error:', err.message);
-    process.exit(1);
-  });
+    process.exitCode = 1;
+  }
+}
+
+startServer();
 
 module.exports = app;

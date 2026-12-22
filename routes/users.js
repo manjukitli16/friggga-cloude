@@ -41,6 +41,7 @@ router.post('/', async (req, res) => {
     const user = await User.create({ name: name.trim(), email: email.trim() });
     res.status(201).json(user);
   } catch (err) {
+    console.error('Failed to create user:', err.message);
     res.status(500).json({ error: 'Failed to create user' });
   }
 });

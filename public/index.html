@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14213d">
+  <title>SmartSave</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div id="landing-view" class="landing-view">
+    <nav class="landing-nav">
+      <button class="brand brand-button" data-go="landing" aria-label="SmartSave home">
+        <span class="brand-mark">S</span><span><b>SmartSave</b></span>
+      </button>
+      <div class="landing-links">
+        <button data-scroll="features">Features</button>
+        <button data-scroll="goals">Savings goals</button>
+        <button data-scroll="about">About</button>
+      </div>
+      <div class="landing-actions">
+        <button class="text-button" data-auth="login">Log in</button>
+        <button class="primary-button" data-auth="register">Get started</button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">SMARTER MONEY. STRONGER FUTURE.</span>
+          <h1>Make Your Money<br><em>Work Smarter.</em></h1>
+          <p>Track income, control expenses, manage monthly budgets and build savings goals - all in one simple workspace built for Indian households.</p>
+          <div class="hero-actions">
+            <button class="primary-button large" data-auth="register">Start saving free <span>&rarr;</span></button>
+            <button class="secondary-button large" data-auth="login">Log in to account</button>
+          </div>
+          <div class="trust-row"><span>&#10003; No credit card</span><span>&#10003; Private & secure</span><span>&#10003; Free forever</span></div>
+        </div>
+        <div class="hero-preview">
+          <div class="preview-window">
+            <div class="preview-top"><span></span><span></span><span></span><b>SmartSave overview</b></div>
+            <div class="preview-body">
+              <div class="preview-side"><b>F</b><span class="active">&#9632;</span><span>&#9632;</span><span>&#9632;</span></div>
+              <div class="preview-main">
+                <div class="preview-title"><div><small>Welcome back</small><strong>Your financial overview</strong></div><span>May 2026</span></div>
+                <div class="preview-stats">
+                  <div><small>Available balance</small><strong>&#8377;84,250</strong><i>+12.4%</i></div>
+                  <div><small>Total savings</small><strong>&#8377;42,800</strong><i>On track</i></div>
+                </div>
+                <div class="preview-chart"><div class="chart-bars"><i style="height:44%"></i><i style="height:65%"></i><i style="height:52%"></i><i style="height:82%"></i><i style="height:72%"></i><i style="height:92%"></i></div><div class="chart-labels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card goal-float"><span class="float-icon">&#9733;</span><div><small>Vacation goal</small><strong>72% funded</strong></div></div>
+          <div class="floating-card saved-float"><span>+</span><div><small>Saved this month</small><strong>&#8377;18,400</strong></div></div>
+        </div>
+      </section>
+
+      <section id="features" class="feature-section">
+        <div class="section-heading"><span class="eyebrow">EVERYTHING IN ONE PLACE</span><h2>Financial clarity, without the complexity.</h2><p>Designed to help you make confident money decisions every day.</p></div>
+        <div class="feature-grid">
+          <article><span class="feature-icon green">&#8599;</span><h3>Smart expense tracking</h3><p>Add income and expenses in seconds. See exactly where your money goes.</p></article>
+          <article><span class="feature-icon navy">&#9638;</span><h3>Monthly budgets</h3><p>Set category limits and get clear progress indicators before you overspend.</p></article>
+          <article><span class="feature-icon orange">&#9733;</span><h3>Savings goals</h3><p>Plan vacations, education and emergency funds with visual progress.</p></article>
+          <article><span class="feature-icon red">&#9681;</span><h3>Useful insights</h3><p>Understand spending patterns through simple monthly and category charts.</p></article>
+        </div>
+      </section>
+
+      <section id="goals" class="goal-showcase">
+        <div class="goal-showcase-copy"><span class="eyebrow">PLAN YOUR NEXT BIG THING</span><h2>Turn goals into achievable milestones.</h2><p>Create a savings goal, add contributions and watch your progress grow. SmartSave keeps every target visible and motivating.</p><button class="primary-button" data-auth="register">Create your first goal</button></div>
+        <div class="goal-showcase-card">
+          <div class="goal-card-head"><span class="goal-emoji">&#9992;</span><div><small>SAVINGS GOAL</small><strong>Family vacation</strong></div><span class="goal-status">On track</span></div>
+          <div class="goal-amount"><strong>&#8377;72,000</strong><span>of &#8377;100,000</span></div>
+          <div class="progress-track"><span style="width:72%"></span></div>
+          <div class="goal-card-foot"><span>72% complete</span><span>Target: Dec 2026</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="about" class="landing-footer">
+      <div><button class="brand brand-button" data-go="landing"><span class="brand-mark">S</span><span><b>SmartSave</b></span></button><p>Simple money management for a stronger financial future.</p></div>
+      <div><strong>Product</strong><button data-scroll="features">Features</button><button data-auth="register">Get started</button></div>
+      <div><strong>Account</strong><button data-auth="login">Log in</button><button data-auth="register">Register</button></div>
+      <div class="footer-bottom">&copy; 2026 SmartSave. Built for better money habits.</div>
+    </footer>
+  </div>
+
+  <div id="auth-view" class="auth-view hidden">
+    <div class="auth-visual">
+      <button class="brand auth-brand" data-go="landing"><span class="brand-mark">S</span><span><b>SmartSave</b></span></button>
+      <div class="auth-quote"><span class="eyebrow">YOUR MONEY, YOUR FUTURE</span><h2>Small habits.<br><em>Big financial wins.</em></h2><p>Join thousands building better money habits with a clearer view of every rupee.</p></div>
+      <div class="auth-pattern"></div>
+    </div>
+    <div class="auth-panel">
+      <button class="close-auth" data-go="landing" aria-label="Close">&times;</button>
+      <div class="auth-card">
+        <span class="eyebrow" id="auth-eyebrow">WELCOME BACK</span>
+        <h1 id="auth-title">Log in to SmartSave</h1>
+        <p id="auth-subtitle">Enter your details to continue to your dashboard.</p>
+        <div id="auth-message" class="form-message" role="alert"></div>
+        <form id="auth-form" novalidate>
+          <label id="name-field" class="auth-field hidden"><span>Full name</span><input name="name" type="text" autocomplete="name" placeholder="Enter your full name"></label>
+          <label class="auth-field"><span>Email address</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label class="auth-field"><span>Password</span><div class="password-wrap"><input name="password" type="password" autocomplete="current-password" placeholder="Minimum 6 characters" required minlength="6"><button type="button" class="password-toggle" aria-label="Show password">&#9673;</button></div></label>
+          <div id="auth-options" class="auth-options"><label><input type="checkbox" name="remember"> Remember me</label><button type="button" id="forgot-button">Forgot password?</button></div>
+          <button class="primary-button auth-submit" type="submit" id="auth-submit">Log in</button>
+        </form>
+        <p class="auth-switch">New to SmartSave? <button id="auth-switch" type="button">Create an account</button></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="app-view" class="app-view hidden">
+    <aside id="sidebar" class="sidebar">
+      <button class="brand brand-button sidebar-brand" data-nav="dashboard"><span class="brand-mark">S</span><span><b>SmartSave</b></span></button>
+      <nav class="side-nav">
+        <button class="nav-item active" data-nav="dashboard"><span>&#9638;</span> Dashboard</button>
+        <button class="nav-item" data-nav="transactions"><span>&#8644;</span> Transactions</button>
+        <button class="nav-item" data-nav="budgets"><span>&#9671;</span> Budgets</button>
+        <button class="nav-item" data-nav="goals"><span>&#9733;</span> Savings goals</button>
+        <button class="nav-item" data-nav="analytics"><span>&#9681;</span> Analytics</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-nav="settings"><span>&#9881;</span> Settings</button>
+        <button class="nav-item logout" id="logout-button"><span>&#8594;</span> Log out</button>
+        <div class="user-mini"><span id="user-avatar">U</span><div><strong id="user-name">User</strong><small id="user-email">user@example.com</small></div></div>
+      </div>
+    </aside>
+    <div class="app-main">
+      <header class="app-header">
+        <button id="menu-button" class="menu-button" aria-label="Open menu">&#9776;</button>
+        <div><small id="header-date">YOUR FINANCIAL OVERVIEW</small><h1 id="page-title">Dashboard</h1></div>
+        <div class="header-actions">
+          <button id="notification-button" class="icon-button" aria-label="Notifications">&#128276;<i></i></button>
+          <button id="quick-add-button" class="primary-button"><span>+</span> Add transaction</button>
+          <span class="header-avatar" id="header-avatar">U</span>
+        </div>
+      </header>
+
+      <main class="app-content">
+        <section id="dashboard-page" class="page active">
+          <div class="welcome-row"><div><h2>Good <span id="day-period">morning</span>, <span id="welcome-name">User</span></h2><p>Here is your financial picture for this month.</p></div><div class="month-picker"><button id="prev-month">&lsaquo;</button><strong id="current-month">May 2026</strong><button id="next-month">&rsaquo;</button></div></div>
+          <div class="summary-grid">
+            <article class="summary-card income"><div class="summary-icon">&#8599;</div><div><small>Total income</small><strong id="income-total">&#8377;0</strong><span id="income-change">This month</span></div></article>
+            <article class="summary-card expense"><div class="summary-icon">&#8600;</div><div><small>Total expenses</small><strong id="expense-total">&#8377;0</strong><span id="expense-change">This month</span></div></article>
+            <article class="summary-card balance"><div class="summary-icon">&#8377;</div><div><small>Available balance</small><strong id="balance-total">&#8377;0</strong><span>Income minus expenses</span></div></article>
+            <article class="summary-card savings"><div class="summary-icon">&#9733;</div><div><small>Total savings</small><strong id="savings-total">&#8377;0</strong><span id="savings-change">Across goals</span></div></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel chart-panel">
+              <div class="panel-head"><div><h3>Income vs expenses</h3><p>Monthly cash flow overview</p></div><span class="panel-badge">Last 6 months</span></div>
+              <canvas id="cashflow-chart" width="700" height="250"></canvas>
+            </article>
+            <article class="panel budget-panel">
+              <div class="panel-head"><div><h3>Monthly budget</h3><p>Overall spending limit</p></div><button class="link-button" data-nav="budgets">Manage</button></div>
+              <div class="budget-ring"><div><strong id="budget-percent">0%</strong><span>used</span></div></div>
+              <div class="budget-info"><span><b id="budget-spent">&#8377;0</b> spent</span><span><b id="budget-limit">&#8377;0</b> limit</span></div>
+            </article>
+          </div>
+          <div class="dashboard-grid lower">
+            <article class="panel">
+              <div class="panel-head"><div><h3>Recent transactions</h3><p>Your latest money activity</p></div><button class="link-button" data-nav="transactions">View all</button></div>
+              <div id="recent-transactions" class="transaction-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-head"><div><h3>Savings goals</h3><p>Your active targets</p></div><button class="link-button" data-nav="goals">View all</button></div>
+              <div id="dashboard-goals" class="mini-goals"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="transactions-page" class="page">
+          <div class="page-heading"><div><h2>Transactions</h2><p>Search, filter and manage all of your money activity.</p></div><button class="primary-button" id="add-transaction-button">+ Add transaction</button></div>
+          <div class="filter-bar">
+            <label class="search-field"><span>&#9906;</span><input id="transaction-search" type="search" placeholder="Search transactions"></label>
+            <select id="transaction-type"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expense</option></select>
+            <select id="transaction-category"><option value="all">All categories</option></select>
+            <button id="clear-filters" class="secondary-button">Clear filters</button>
+          </div>
+          <article class="panel table-panel"><div id="transactions-table" class="transaction-table"></div></article>
+        </section>
+
+        <section id="budgets-page" class="page">
+          <div class="page-heading"><div><h2>Monthly budgets</h2><p>Create category limits and stay on track.</p></div><button class="primary-button" id="add-budget-button">+ Add budget</button></div>
+          <div id="budget-cards" class="budget-grid"></div>
+        </section>
+
+        <section id="goals-page" class="page">
+          <div class="page-heading"><div><h2>Savings goals</h2><p>Turn future plans into practical savings milestones.</p></div><button class="primary-button" id="add-goal-button">+ Add savings goal</button></div>
+          <div id="goals-grid" class="goals-grid"></div>
+        </section>
+
+        <section id="analytics-page" class="page">
+          <div class="page-heading"><div><h2>Analytics</h2><p>Understand your income, expenses and savings patterns.</p></div><select id="analytics-period"><option value="6">Last 6 months</option><option value="12">Last 12 months</option></select></div>
+          <div class="analytics-grid">
+            <article class="panel"><div class="panel-head"><div><h3>Expense breakdown</h3><p>Spending by category</p></div></div><div class="pie-layout"><div id="expense-pie" class="expense-pie"></div><div id="pie-legend" class="pie-legend"></div></div></article>
+            <article class="panel"><div class="panel-head"><div><h3>Monthly cash flow</h3><p>Income and expense comparison</p></div></div><canvas id="analytics-chart" width="700" height="300"></canvas></article>
+          </div>
+          <div class="insight-grid" id="insight-cards"></div>
+        </section>
+
+        <section id="settings-page" class="page">
+          <div class="page-heading"><div><h2>Settings</h2><p>Manage your profile and app preferences.</p></div></div>
+          <div class="settings-grid">
+            <article class="panel settings-card"><h3>Profile details</h3><form id="profile-form"><label>Full name<input name="name" required></label><label>Email address<input name="email" type="email" required></label><button class="primary-button" type="submit">Save profile</button></form></article>
+            <article class="panel settings-card"><h3>Currency & month</h3><label>Currency<select id="currency-select"><option value="INR">Indian Rupee (INR)</option><option value="USD">US Dollar (USD)</option></select></label><label>Default monthly budget<input id="default-budget" type="number" min="0"></label><button class="primary-button" id="save-preferences">Save preferences</button></article>
+            <article class="panel settings-card danger-card"><h3>Data management</h3><p>Reset all demo transactions, budgets and savings goals. Your account stays active.</p><button class="danger-button" id="reset-data">Reset financial data</button></article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="transaction-dialog" class="app-dialog">
+    <form id="transaction-form">
+      <div class="dialog-head"><div><small>NEW MONEY ACTIVITY</small><h2>Add transaction</h2></div><button type="button" class="close-dialog">&times;</button></div>
+      <div class="form-grid">
+        <label>Type<select name="type" required><option value="expense">Expense</option><option value="income">Income</option></select></label>
+        <label>Amount<input name="amount" type="number" min="1" step="0.01" required placeholder="0"></label>
+        <label>Category<select name="category" required></select></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label class="full">Description<input name="description" required maxlength="80" placeholder="e.g. Monthly salary"></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="secondary-button close-dialog">Cancel</button><button type="submit" class="primary-button">Save transaction</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="budget-dialog" class="app-dialog">
+    <form id="budget-form">
+      <div class="dialog-head"><div><small>MONTHLY LIMIT</small><h2>Add budget</h2></div><button type="button" class="close-dialog">&times;</button></div>
+      <div class="form-grid">
+        <label>Category<select name="category" required></select></label>
+        <label>Monthly limit<input name="limit" type="number" min="1" required placeholder="0"></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="secondary-button close-dialog">Cancel</button><button type="submit" class="primary-button">Save budget</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="goal-dialog" class="app-dialog">
+    <form id="goal-form">
+      <div class="dialog-head"><div><small>SAVINGS TARGET</small><h2>Add savings goal</h2></div><button type="button" class="close-dialog">&times;</button></div>
+      <div class="form-grid">
+        <label>Goal name<input name="name" required maxlength="60" placeholder="e.g. Emergency fund"></label>
+        <label>Target amount<input name="target" type="number" min="1" required placeholder="0"></label>
+        <label>Current savings<input name="saved" type="number" min="0" required value="0"></label>
+        <label>Target date<input name="date" type="date" required></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="secondary-button close-dialog">Cancel</button><button type="submit" class="primary-button">Create goal</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="contribution-dialog" class="app-dialog">
+    <form id="contribution-form">
+      <div class="dialog-head"><div><small>ADD SAVINGS</small><h2>Contribute to goal</h2></div><button type="button" class="close-dialog">&times;</button></div>
+      <input type="hidden" name="goalId">
+      <label>Contribution amount<input name="amount" type="number" min="1" required placeholder="0"></label>
+      <div class="dialog-actions"><button type="button" class="secondary-button close-dialog">Cancel</button><button type="submit" class="primary-button">Add contribution</button></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
